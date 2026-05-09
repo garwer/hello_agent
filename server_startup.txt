@@ -1,0 +1,9 @@
+🤖 helloagent MCP Server
+   地址: http://localhost:8080/
+   技能: 4 个技能, 6 个工具
+     📦 时间技能
+     📦 计算器技能
+     📦 回显技能
+     📦 LangChain 技能
+   按 Ctrl+C 停止
+

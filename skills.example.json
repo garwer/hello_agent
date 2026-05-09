@@ -1,0 +1,17 @@
+{
+  "skills": [
+    {
+      "name": "文件系统技能",
+      "desc": "读写文件、列出目录等操作 (需要安装 @modelcontextprotocol/server-filesystem)",
+      "type": "subprocess",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    },
+    {
+      "name": "网络搜索技能",
+      "desc": "连接外部 MCP HTTP 服务器",
+      "type": "http",
+      "url": "http://localhost:8081/mcp"
+    }
+  ]
+}
